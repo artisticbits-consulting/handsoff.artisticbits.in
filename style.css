@@ -22,3 +22,18 @@ ol { padding-left: 1.25rem; max-width: 42rem; }
 li { margin: .4rem 0; }
 footer { border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
 footer p { max-width: 64rem; margin: 0 auto; padding: 1.5rem 1.25rem; }
+nav { max-width: 64rem; margin: 0 auto; padding: .9rem 1.25rem; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+nav a { text-decoration: none; }
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-underline-offset: .3em; }
+nav .brand { color: var(--ink); font-weight: 700; margin-right: auto; }
+.button { display: inline-block; background: #3ddc84; color: #0b111a; font-weight: 600; text-decoration: none; padding: .6rem 1.2rem; border-radius: .6rem; }
+.hero .note { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+.hero .note a:not(.button) { color: #fff; }
+.text h1 { font-size: 2.25rem; margin: 1rem 0; }
+.text h3 { margin: 1.5rem 0 .5rem; font-size: 1.05rem; }
+.shots { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0; }
+figure { margin: 0; flex: 1 1 12rem; max-width: 15rem; }
+figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 1rem; }
+figcaption { color: var(--soft); font-size: .95rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--line); }
